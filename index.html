@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quick Note Taker</title>
+
+  <style>
+    body {
+      font-family: system-ui;
+      padding: 20px;
+      background: #2f4f4f;
+      color: white;
+    }
+
+    textarea {
+      width: 95%;
+      height: 60vh;
+      font-size: 18px;
+      padding: 15px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      padding: 12px 30px;
+      font-size: 18px;
+      background: #316357;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    button:hover {
+      background: #3b7a6c;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Quick Note Taker</h1>
+
+  <textarea id="note" placeholder="Start typing your note..."></textarea>
+
+  <br><br>
+
+  <button id="save">Save Note</button>
+
+  <!-- External JS file -->
+  <script src="renderer.js"></script>
+
+</body>
+</html>
